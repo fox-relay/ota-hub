@@ -1,0 +1,10 @@
+{
+  "datetime": 1796780477,
+  "filename": "PixelOS_blossom-14.0-TEST-DUMMY.zip",
+  "id": "pixelos-blossom-test-dummy",
+  "size": 1750000000,
+  "url": "https://github.com/fox-relay/ota-hub/releases/download/test/PixelOS_blossom-14.0-TEST-DUMMY.zip",
+  "version": "fourteen",
+  "filehash": "00000000000000000000000000000000",
+  "maintainers": [{ "name": "fiyuu", "github_username": "kitsunee02" }]
+}
